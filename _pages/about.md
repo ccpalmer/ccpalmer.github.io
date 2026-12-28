@@ -45,9 +45,11 @@ My outside hobbies include [astronomy/astrophotography][PPMO], competitive marks
 ||||||| 671c4cc
 My outside hobbies include amateur [astronomy/astrophotography][PPMO], competitive marksmanship, and my family.
 =======
+
 My outside hobbies include my family, [astronomy/astrophotography][PPMO], competitive marksmanship,
 and continuous property maintenance along with the requisite diesel tractor & all its implements for
 year-round entertainment!
->>>>>>> 3cb7347e49bae9b9a4c0d2fb1311de229c9545a4
+
+> > > > > > > 3cb7347e49bae9b9a4c0d2fb1311de229c9545a4
 
 [PPMO]: assets/img/CCP_in_Pod.jpeg

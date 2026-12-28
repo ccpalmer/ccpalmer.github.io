@@ -34,13 +34,13 @@ The instructor is deeply indebted to these outstanding educators.
 
 #### ![right arrow](../assets/img/comic_right_arrow.png) <big>**CS 305 Software Security**</big>
 
-##### Offered: Spring 2026, Spring 2027 
+##### Offered: Spring 2026, Spring 2027
 
 Modern society depends on software. Telecommunications, commerce, medical systems, transportation, energy production and distribution, government, and operation and management of critical infrastructures are a few examples where lives and livelihoods depend on the reliable operation of software. For something so vital to everyday lives around the world, software is often fragile, resulting in unexpected results or complete failures. This also makes software a target of those hoping to capitalize on this fragility for criminal activities, influence or notoriety, or disruption. This course will explore modern techniques for building software systems that are reliable, resilient, and secure. The Rust programming language is covered, along with software build systems and the DevOps and methodologies.
 
 ## Learning outcomes
 
-Students will ... 
+Students will ...
 
 - gain a variety of strategies for designing and building secure and reliable software.
 - learn how security is a key component in modern software development
