@@ -40,6 +40,14 @@ Favorite quote:
 
 I'm married to [Elaine R. Palmer](https://research.ibm.com/people/elaine-palmer), a remarkable security nerd also at [IBM Research](http://www.research.ibm.com). We have three sons aged 24, 21, and 21, and a looney Labradoodle.
 
+<<<<<<< HEAD
 My outside hobbies include [astronomy/astrophotography][PPMO], competitive marksmanship, and my family.
+||||||| 671c4cc
+My outside hobbies include amateur [astronomy/astrophotography][PPMO], competitive marksmanship, and my family.
+=======
+My outside hobbies include my family, [astronomy/astrophotography][PPMO], competitive marksmanship,
+and continuous property maintenance along with the requisite diesel tractor & all its implements for
+year-round entertainment!
+>>>>>>> 3cb7347e49bae9b9a4c0d2fb1311de229c9545a4
 
 [PPMO]: assets/img/CCP_in_Pod.jpeg

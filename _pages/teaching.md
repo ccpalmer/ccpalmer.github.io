@@ -10,18 +10,18 @@ nav_order: 6
 
 #### ![right arrow](../assets/img/comic_right_arrow.png) <big>**CS 465 Full Stack**</big>
 
-##### Offered: Fall 2025, Spring 2026, Fall 2026, Spring 2027 (CS650)
+##### Offered: Fall 2025, Spring 2026, Fall 2026, Spring 2027 (CS650), Spring & Fall 2026, Spring 2027
 
 This is a new hands-on course where we introduce students to leading-edge techniques for fulll-stack
 web development. The class is an intense adventure requiring participation inside and outside of
 class. There will be project assignments, in-class activities, and a collaborative final project.
 
-The focus will be on the MERN stack, which is composed of MongoDB, Express.js, React, and Node.js.
+The focus will be on the JavaScript, React, Express, and Node.js, with a healthy dose of git.
 Students will use JavaScript for both the front-end (user interface) and back-end (server-side logic
-and database interactions).
+and transaction management).
 
 **Topics include:** static pages, Internet protocols, layout, markup, event-driven asynchronous
-programming, testing, deployment, security & privacy, scalability, and user experience.
+programming, testing, deployment, security & privacy, scalability, accessibility, and user experience.
 
 **Prerequisites**: CS 340
 
@@ -48,6 +48,7 @@ Students will ...
 - develop a solid understanding of the Rust programming language.
 
 ---
+
 ---
 
 ## Courses I taught at Dartmouth
@@ -58,17 +59,17 @@ Students will ...
 
 Debut offering: Spring 2025
 
-  Modern society depends on software. Telecommunications, commerce, medical systems, transportation,
-  energy production and  distribution, government, and operation and management of critical
-  infrastructures are a few examples where lives and livelihoods depend on the reliable operation of
-  software. For something so vital to everyday lives around the world, software is often fragile,
-  resulting in unexpected results or complete failures. This also makes software a target of those
-  hoping to capitalize on this fragility for criminal activities, influence or notoriety, or
-  disruption. This course will explore modern techniques for building software systems that are
-  reliable, resilient, and secure. The primary topics will include the Rust programming language
-  along with software build systems and the DevOps/DevSecOps methodologies.
+Modern society depends on software. Telecommunications, commerce, medical systems, transportation,
+energy production and distribution, government, and operation and management of critical
+infrastructures are a few examples where lives and livelihoods depend on the reliable operation of
+software. For something so vital to everyday lives around the world, software is often fragile,
+resulting in unexpected results or complete failures. This also makes software a target of those
+hoping to capitalize on this fragility for criminal activities, influence or notoriety, or
+disruption. This course will explore modern techniques for building software systems that are
+reliable, resilient, and secure. The primary topics will include the Rust programming language
+along with software build systems and the DevOps/DevSecOps methodologies.
 
-### COSC 50 Software Design and Implementation  
+### COSC 50 Software Design and Implementation
 
 Previously offered: _2012, 2013, 2015, 2016, 2018, 2021, 2022, Winter 2023,
 Spring 2023, Fall 2023, Winter 2024, Spring 2024, and Fall 2024_.
@@ -101,3 +102,4 @@ complex information structures as well as algorithms for processing
 these structures efficiently and for retrieving the information they
 contain. The course does include some programming. Topics include
 Relational Databases as well as NOSQL (Not Only SQL) data stores.
+---
