@@ -23,6 +23,6 @@ The equipment in the observatory:
 I'm just learning how to use it, so here are a couple of the first
 images from the SeeStar:
 
-[Messier 51: Whirlpool galaxy](assets/img/M51SeeStar.jpeg)
+[Messier 51: Whirlpool galaxy](../assets/img/M51SeeStar.jpeg)
 <br/>
-[Messier 42: Orion nebula](assets/img/M42SeeStar.jpeg)
+[Messier 42: Orion nebula](../assets/img/M42SeeStar.jpeg)
